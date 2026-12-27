@@ -64,3 +64,4 @@ Adopt one habit from day one: turn off Autopilot's sharpening on every image unt
 Topaz Photo AI is a trademark of Topaz Labs. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Version behavior and available modules can differ between releases.
 
 <!-- m:de87a17f6b -->
+
